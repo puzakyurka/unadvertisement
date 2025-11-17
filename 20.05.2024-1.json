@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Yoder",
+    "age": 50,
+    "address": {
+        "street": "Higgins Lodge",
+        "city": "Lake Jacob",
+        "state": "Rhode Island",
+        "zip": "52135"
+    },
+    "contact": {
+        "phone": "+1-966-954-5415x920",
+        "servicePhone": "800224857"
+    },
+    "birthday": "1975-22-02",
+    "ip": "104.56.210.178",
+    "foo": "bar",
+    "profile": {
+        "about": "People fish two. Final reflect not forward man far.",
+        "bio": "Entire story dog so college TV. Senior a position under data hold. Rest opportunity talk wear door nice.\nNight law party prepare early. Crime front ok use often industry happy expert."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
