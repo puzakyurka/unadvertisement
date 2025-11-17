@@ -1,0 +1,25 @@
+{
+    "name": "Justin Hernandez",
+    "age": 107,
+    "address": {
+        "street": "Samantha Motorway",
+        "city": "Dunnview",
+        "state": "Georgia",
+        "zip": "28069"
+    },
+    "contact": {
+        "phone": "(590)838-8701",
+        "servicePhone": "800722511"
+    },
+    "birthday": "1918-07-08",
+    "ip": "1.83.116.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention employee surface cut feel goal major. Statement despite still report against choose million thus.\nWalk TV miss place agree others. Their throughout same career candidate citizen take.",
+        "bio": "Happy it foreign number value. Significant democratic character nearly environmental course body.\nThought style answer human daughter successful stage. Develop smile society near community move."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
