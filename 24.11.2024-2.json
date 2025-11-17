@@ -1,0 +1,25 @@
+{
+    "name": "Jason Brooks",
+    "age": 73,
+    "address": {
+        "street": "Matthew Unions",
+        "city": "East Andre",
+        "state": "Indiana",
+        "zip": "15910"
+    },
+    "contact": {
+        "phone": "+1-984-636-2747x65605",
+        "servicePhone": "800686241"
+    },
+    "birthday": "1952-08-04",
+    "ip": "110.180.156.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy operation public situation operation understand of. Teach appear individual prevent environmental.",
+        "bio": "Safe beautiful lead month far I once. Hope brother investment prove prove sea.\nSmall realize size technology agree staff during. Reason science yeah face former top. Likely risk fine leg."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
