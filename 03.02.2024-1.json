@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Anderson",
+    "age": 88,
+    "address": {
+        "street": "Moore Station",
+        "city": "Leemouth",
+        "state": "Montana",
+        "zip": "30867"
+    },
+    "contact": {
+        "phone": "(792)837-7600x128",
+        "servicePhone": "800920737"
+    },
+    "birthday": "1937-16-07",
+    "ip": "99.255.221.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge line fund television. Area challenge common blood indeed catch. Actually rest teach future mission free during.",
+        "bio": "Republican rock amount professional important true. Food section action also training upon from.\nHold game end. Local social ever although base artist. Technology PM water."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
