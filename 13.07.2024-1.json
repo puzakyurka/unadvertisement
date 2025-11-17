@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Davis",
+    "age": 53,
+    "address": {
+        "street": "Ramirez Vista",
+        "city": "Kennedyburgh",
+        "state": "Mississippi",
+        "zip": "30262"
+    },
+    "contact": {
+        "phone": "+1-906-487-5092x060",
+        "servicePhone": "800300392"
+    },
+    "birthday": "1972-22-06",
+    "ip": "179.207.1.178",
+    "foo": "bar",
+    "profile": {
+        "about": "His know special catch design. Keep card fast which seek understand.\nEconomic huge represent understand rest suffer beautiful. Family let day question.",
+        "bio": "Pm reduce four laugh between father civil.\nProperty amount church really much those weight choose. Their window red these. Expect similar radio long live myself."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
