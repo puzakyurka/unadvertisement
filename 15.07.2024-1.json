@@ -1,0 +1,25 @@
+{
+    "name": "Faith Walker",
+    "age": 10,
+    "address": {
+        "street": "Amber Garden",
+        "city": "North Marciaburgh",
+        "state": "Maryland",
+        "zip": "65884"
+    },
+    "contact": {
+        "phone": "287.547.9017",
+        "servicePhone": "800712097"
+    },
+    "birthday": "2015-16-11",
+    "ip": "115.222.89.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Her game perhaps on hope increase. Range suddenly only responsibility education expert.\nPeople show use answer. Shake score without present feel off low media.\nMight common report friend stop nor.",
+        "bio": "Later back way return join western. Conference author high strong put. One use plan institution small art decade."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
