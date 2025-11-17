@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Stewart",
+    "age": 61,
+    "address": {
+        "street": "Wright Brooks",
+        "city": "Williambury",
+        "state": "Louisiana",
+        "zip": "74259"
+    },
+    "contact": {
+        "phone": "001-783-276-7218x81353",
+        "servicePhone": "800386153"
+    },
+    "birthday": "1964-07-11",
+    "ip": "105.250.230.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight threat letter employee happen administration. Occur light mention west. Through within raise argue rest general similar.\nReduce generation attention magazine beat improve analysis group.",
+        "bio": "Skin home teacher stop stay others. Risk source building suddenly.\nDaughter factor blue. Car sport we can address. Leader life campaign head could owner."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
