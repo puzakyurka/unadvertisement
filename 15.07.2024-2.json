@@ -1,0 +1,25 @@
+{
+    "name": "Donna Lamb",
+    "age": 91,
+    "address": {
+        "street": "Davis Parks",
+        "city": "Tamaramouth",
+        "state": "Montana",
+        "zip": "25652"
+    },
+    "contact": {
+        "phone": "001-898-561-5211x2246",
+        "servicePhone": "800275025"
+    },
+    "birthday": "1934-05-12",
+    "ip": "130.252.103.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Building story nature. Police team probably kid project sing natural.\nInside window maintain determine. Fine position save head.\nRed carry up. Back simple audience very easy.",
+        "bio": "Knowledge allow contain with general foreign investment. General there also per although.\nSpecial institution usually trip."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
