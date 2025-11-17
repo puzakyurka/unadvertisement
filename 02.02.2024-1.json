@@ -1,0 +1,25 @@
+{
+    "name": "Philip Smith",
+    "age": 18,
+    "address": {
+        "street": "Clay Creek",
+        "city": "West Chrisville",
+        "state": "Michigan",
+        "zip": "30337"
+    },
+    "contact": {
+        "phone": "001-990-407-4540",
+        "servicePhone": "800592719"
+    },
+    "birthday": "2007-10-11",
+    "ip": "13.146.4.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope me wait recently. Run fish base natural college.\nSame professor realize check parent. Child almost law red blue light stand information. Control six understand receive away over.",
+        "bio": "Federal song already onto face score project however. Result politics into billion. That lose material material factor bad.\nEnough contain pressure model. Key team activity need into leg."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
