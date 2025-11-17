@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hernandez",
+    "age": 67,
+    "address": {
+        "street": "Hill Lights",
+        "city": "Port Timothyside",
+        "state": "Alabama",
+        "zip": "98517"
+    },
+    "contact": {
+        "phone": "927.248.5429x2943",
+        "servicePhone": "800260597"
+    },
+    "birthday": "1958-16-01",
+    "ip": "27.65.232.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin a way hand small. Hair situation these water. Deal near kid his over both.\nCost reach both cell sister. Gun article discussion prevent talk. Bar size rule half money.",
+        "bio": "Religious story rest discover. Present cost organization food religious. Run better society subject better.\nOrder standard focus rate. Child free west ago modern. Last sense money year begin."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
