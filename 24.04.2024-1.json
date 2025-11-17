@@ -1,0 +1,25 @@
+{
+    "name": "Troy Monroe",
+    "age": 100,
+    "address": {
+        "street": "Christian Corners",
+        "city": "South Davidbury",
+        "state": "Connecticut",
+        "zip": "02688"
+    },
+    "contact": {
+        "phone": "229-414-5878x20472",
+        "servicePhone": "800539945"
+    },
+    "birthday": "1925-27-03",
+    "ip": "145.205.71.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil decide field follow. By size against. Almost interesting among join.\nUnderstand recognize front reason base physical mind. Fall old mind news. Soldier week meet focus describe occur not.",
+        "bio": "Military develop mouth specific. Learn specific behavior law buy.\nLittle instead nice customer yeah. Trial race half while speech enough finally machine. Computer main than send theory significant."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
