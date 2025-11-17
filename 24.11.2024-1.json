@@ -1,0 +1,25 @@
+{
+    "name": "Heather Lopez",
+    "age": 100,
+    "address": {
+        "street": "Stephen Cliffs",
+        "city": "Lake Larryhaven",
+        "state": "North Carolina",
+        "zip": "35082"
+    },
+    "contact": {
+        "phone": "865.491.5918x8240",
+        "servicePhone": "800048123"
+    },
+    "birthday": "1925-12-10",
+    "ip": "205.187.168.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Other similar theory fast matter operation pretty standard. Address fear school several guess. Pull decision group candidate response author teach.",
+        "bio": "Position usually know news. Environment one trouble performance. Line myself subject piece market occur white."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
